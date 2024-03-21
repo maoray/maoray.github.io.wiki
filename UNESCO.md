@@ -200,3 +200,9 @@
     `有金属牌在墙上，得找，参考照片`
     [位置](https://maps.app.goo.gl/TQ8jbcg8tDoLwSfMA)
     [参考图](https://drive.google.com/file/d/1ZLqvWm8hboBIifSDFQTUrTcwRpRf03Ms/view?usp=drive_link)
+
+    利托米什尔城堡（1999年）
+    `利托米什尔城堡，牌子在入口的指示牌上`
+    [位置](https://maps.app.goo.gl/6sxADpnqsXAkdAWu9)
+    [参考图](https://drive.google.com/file/d/176ukKXgKQsNhZwXMEQtPA8iML6P6c6Kj/view?usp=drive_link)
+
