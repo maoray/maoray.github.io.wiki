@@ -206,3 +206,13 @@
     [位置](https://maps.app.goo.gl/6sxADpnqsXAkdAWu9)
     [参考图](https://drive.google.com/file/d/176ukKXgKQsNhZwXMEQtPA8iML6P6c6Kj/view?usp=drive_link)
 
+    奥洛穆茨三位一体圣柱（2000年）
+    `圣柱的牌子暂未找到`
+    [位置](https://maps.app.goo.gl/UQqLc5K4qLknE7ds8)
+
+7. 克罗梅日什的花园和城堡（1998年）
+`克罗梅日什的花园和城堡，花园的牌子在入口附近，小停车场对着的大门边有白色的牌子`
+[花园位置](https://maps.app.goo.gl/Hnntjh4PGBPMxH249)
+[花园参考图](https://drive.google.com/file/d/1wJzzoOW9h8_PiuW7kNi7kSYF-kSXIFH_/view?usp=drive_link)
+[城堡位置](https://maps.app.goo.gl/GCqnRJ3ZtYxdt4R67)
+[城堡参考图](https://drive.google.com/file/d/1Hoc9NJjnJQyBtM2U94FYi1LQoie-3rKH/view?usp=drive_link)
