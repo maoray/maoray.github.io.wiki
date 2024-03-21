@@ -112,3 +112,85 @@
 [位置](https://maps.app.goo.gl/s9H9eHdEvbj21gwE9)
 [参考图1](https://drive.google.com/file/d/1W-1YpN8dc3hKQLAKVMueFe2AnqJXbJez/view?usp=drive_link)
 [参考图2](https://drive.google.com/file/d/15wqVRyx8v-YQk8xf-0-TcERLEdK5ya8t/view?usp=drive_link)
+
+# Austria
+1. 维也纳历史中心2001年
+`未找到牌子`
+
+    申布伦宫殿和花园（美泉宫花园，1996年）
+    `sisi博物馆边上可能有标识`
+    [位置](https://maps.app.goo.gl/Kur5ukRJDrn3TmSD6)
+    [参考图](https://drive.google.com/file/d/1tDzmooxt6xwXwCoCIhuBKwvACMTaiCeT/view?usp=drive_link)
+
+2. 瓦豪文化景观（c,2000年）
+`瓦豪文化景观，入口处的招牌上有标志`
+[位置](https://maps.app.goo.gl/3NaPts9NL8qGxZBs9)
+[参考图1](https://drive.google.com/file/d/16_DSJB0ttkFcQxWueg698yPWekZU2PzV/view?usp=drive_link)
+[参考图2](https://drive.google.com/file/d/1orpcJuB8bdySmr4bNv8mjNUNYLIpemDC/view?usp=drive_link)
+    Göttweig Abbey（瓦豪的另外一个点）
+    `院子里的石头上`
+    [位置](https://maps.app.goo.gl/VbfU1ttSkU3H4TTw5)
+    [参考图](https://drive.google.com/file/d/1DeZu1DXcnWFIJnzQrioV9KOz87BN5MoZ/view?usp=drive_link)
+
+    哈尔施塔特文化景观（1997年）
+    `哈尔施塔特，博物馆的外墙旗子上有标志`
+    [位置](https://maps.app.goo.gl/Kvbo7hni1Ej4ac8d9)
+    [参考图](https://drive.google.com/file/d/1sK5bmvEMWt9vp-afOOW4_U0h-dxcvyJC/view?usp=drive_link)
+
+    萨尔茨堡历史中心（c,1996年）
+    `萨尔茨堡历史中心，在雕塑前面地上有标志`
+    [位置](https://maps.app.goo.gl/TidXCu8Qu1FFzU9U7)
+    [参考图](https://drive.google.com/file/d/1P5x8csZ21yi1n9EEwSX8H88Halhu1RP0/view?usp=drive_link)
+
+3. 克鲁姆洛夫历史中心（1992年）
+`克鲁姆洛夫历史中心，从停车场走到城堡的路上有标志`
+[位置](https://maps.app.goo.gl/xT46kCKdYPPqrMgc8)
+[参考图1](https://drive.google.com/file/d/1jC4QaD2cnWz9o92AmbuZ4rcC_ooedW4C/view?usp=drive_link)
+[参考图2](https://drive.google.com/file/d/1p3jI8dWLwesQ_Kwd3E5k7oOYzX36aQ-t/view?usp=drive_link)
+[参考图3](https://drive.google.com/file/d/1YsgovFi55YV6I2uB2J9IaSawBH2S--Ux/view?usp=drive_link)
+
+    霍拉索维采历史村落保护区Holašovice Infocentrum村
+    `村里的游客信息中心可能有标志，某块墙上有牌子`
+    [位置](https://maps.app.goo.gl/2YCoGEY71HnKsTTs7)
+    [参考图1](https://drive.google.com/file/d/1Q2Dj6rCKNUy-D7W2HzOQ6KlsM4Eaw9-S/view?usp=drive_link)
+    [参考图2](https://drive.google.com/file/d/1h-gt7GLhVUldvPAMfhVQgafbVbFG5aj-/view?usp=drive_link)
+
+    布拉格历史中心（1992年）
+    `在街道边有简易的牌子`
+    [位置](https://maps.app.goo.gl/jKQWmK8TMY4kNJZdA)
+    [参考图1](https://drive.google.com/file/d/11wvF131vLNho9SMnJfmOqwNgx69XaFvq/view?usp=drive_link)
+    [参考图2](https://drive.google.com/file/d/1g3zN5sOHvPfdUkX--gRNzhm5UMQBoIUs/view?usp=drive_link)
+
+4. 厄尔士/克鲁什内山脉矿区（2019）
+`厄尔士/克鲁什内山脉矿区,路边的石头墙上有标志`
+[位置1](https://maps.app.goo.gl/GKEPrDiGHECLzVUD8)
+[位置2](https://maps.app.goo.gl/NsuuXTEAneUKo5Ck9)
+[参考图](https://drive.google.com/file/d/1r4gnbdlHOeYdDS_-PdyWuSEpMN4jivhF/view?usp=drive_link)
+
+    扎特茨及萨兹啤酒花景区
+    `新晋的遗产，未发现牌子`
+    [位置](https://maps.app.goo.gl/ZJTE953HX6F6o8uRA)
+
+5. 拉贝河畔克拉德鲁比的仪式马车用马繁育与训练景观
+`在大门口有标志`
+[位置](https://maps.app.goo.gl/bYPaCk2yY6KZcDGm6)
+[参考图](https://drive.google.com/file/d/1EOqv_kTMPsxuSrWo55s2OiGIgk7lTNPG/view?usp=drive_link)
+
+    库特纳霍拉历史城区的圣巴拉巴教堂
+    `圣母升天教堂的牌子在门口左侧`
+    [位置](https://maps.app.goo.gl/jAuHC1GSg1LU9h9o6)
+    [参考图1](https://drive.google.com/file/d/1cg7NmLAFns33ZarlqqBmwREMEtYDUPdG/view?usp=drive_link)
+    [参考图2](https://drive.google.com/file/d/1QGMeRkYzZfSYeuoLhIYTaAh0D4pQvuKV/view?usp=drive_link)
+    塞德莱茨的圣母玛利亚大教堂
+    `门口的墙上有牌子`
+    [位置](https://maps.app.goo.gl/oezmryYz4bhd185RA)
+    
+    泰尔契历史中心（1992年）
+    `泰尔奇水城堡，在入口的马路边`
+    [位置](https://maps.app.goo.gl/p2oDCR5WyBmxbGwR9)
+    [参考图](https://drive.google.com/file/d/1xswd50pQOR93Se_NXYBZO6iJVVQAdig7/view?usp=drive_link)
+
+6. 特热比奇犹太社区及圣普罗科皮乌斯大教堂
+`游客中心门口的招牌上有标识，教堂外墙上也可能有牌子`
+[位置](https://maps.app.goo.gl/p9zopaWBgPW5HQA88)
+[参考图](https://drive.google.com/file/d/15dyMbndmo82h1DyrWGiW2uoRX2x46I6u/view?usp=drive_link)
