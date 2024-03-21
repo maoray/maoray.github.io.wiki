@@ -113,7 +113,7 @@
 [参考图1](https://drive.google.com/file/d/1W-1YpN8dc3hKQLAKVMueFe2AnqJXbJez/view?usp=drive_link)
 [参考图2](https://drive.google.com/file/d/15wqVRyx8v-YQk8xf-0-TcERLEdK5ya8t/view?usp=drive_link)
 
-# Austria
+# Austria + Czech Republic
 1. 维也纳历史中心2001年
 `未找到牌子`
 
@@ -262,7 +262,7 @@
     [位置1](https://maps.app.goo.gl/Wt6reWcA4xdRtBMw5)
     [位置2](https://maps.app.goo.gl/G6WgepHdFrTpjJJc8)
 
-# Slovakia
+# Slovakia + Austria
 1. 巴尔代约夫古城保护区 2000年
 `巴尔代约夫古城保护区，牌子在市政厅的墙上`
 [位置](https://maps.app.goo.gl/6ivXb6XyU6pE2aPQ6)
@@ -303,3 +303,13 @@
     [参考图1](https://drive.google.com/file/d/1rtH5mqFsdedyPCVtuOwk5zafYMI_Iazp/view?usp=drive_link)
     [参考图2](https://drive.google.com/file/d/17xkxTTQ7w_wMGJIxBXArJKk2By9aDMqJ/view?usp=drive_link)
     [参考图3](https://drive.google.com/file/d/1MMr0eOOhoR_Fg1FVqdJaKqX1UDpFGJHf/view?usp=drive_link)
+
+# Slovenia + Croatia
+1. 卢布尔雅那
+`暂未找到`
+
+2. 波雷奇历史中心的尤弗拉西苏斯大教堂建筑群1997
+`尤弗拉西苏斯大教堂，内部的招牌上有标`
+[位置](https://maps.app.goo.gl/jgBrAT4husAZ9a3a9)
+[参考图1](https://drive.google.com/file/d/1wqnIX0biR2xR2c-ttY2SgazI7BJNRR6x/view?usp=drive_link)
+[参考图2](https://drive.google.com/file/d/1RwHKeWUqk-IhLpHnfN1aF-MsJE2vvdnP/view?usp=drive_link)
