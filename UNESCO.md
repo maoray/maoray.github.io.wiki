@@ -195,3 +195,8 @@
 [位置1](https://maps.app.goo.gl/yCLJxCwvKQMRTxpX9)
 [位置2](https://maps.app.goo.gl/p9zopaWBgPW5HQA88)
 [参考图](https://drive.google.com/file/d/15dyMbndmo82h1DyrWGiW2uoRX2x46I6u/view?usp=drive_link)
+
+    泽列纳-霍拉的臬玻穆的圣若望朝圣教堂
+    `有金属牌在墙上，得找，参考照片`
+    [位置](https://maps.app.goo.gl/TQ8jbcg8tDoLwSfMA)
+    [参考图](https://drive.google.com/file/d/1ZLqvWm8hboBIifSDFQTUrTcwRpRf03Ms/view?usp=drive_link)
