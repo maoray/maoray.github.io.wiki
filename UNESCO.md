@@ -268,5 +268,38 @@
 [位置](https://maps.app.goo.gl/6ivXb6XyU6pE2aPQ6)
 [参考图](https://drive.google.com/file/d/1uvTrMX6vLUWiSrMTqRqVrGp1cf2HukSw/view?usp=drive_link)
 
+    喀尔巴阡山斯洛伐克段的原木教堂（2008）
+    `原木教堂，牌子在教堂的木墙上，从院子北面的门进去能看到（第二个地址也有教堂，作为备份）`
+    [位置1](https://maps.app.goo.gl/tojGVYHnRjkSBQ3B7)
+    [位置2](https://maps.app.goo.gl/xcbB35edqBMZcKWc7)
+    [参考图](https://drive.google.com/file/d/1rTStLUXmY4u2QEvgepjCdZgvnRDFP_ZG/view?usp=drive_link)
 
-    
+    勒沃卡·斯皮思城堡文化古迹（1993年）
+    `大门边有石牌，山脚下有木牌`
+    [位置](https://maps.app.goo.gl/4UgFuFXvPJyZSPdd6)
+    [参考图1](https://drive.google.com/file/d/1J6KL2DmUzikKb3O6kTvF7VhyM4LNKm3J/view?usp=drive_link)
+    [参考图2](https://drive.google.com/file/d/1xtOr7LWMezuLTerSK5X4il1t9loZV76O/view?usp=drive_link)
+
+2. 弗尔科利内茨（1993年）
+`停车场入口就有标志，村里的黄色墙壁房子也挂了牌。`
+[位置](https://maps.app.goo.gl/2teM7BwVnbyZW4UW8)
+[参考图1](https://drive.google.com/file/d/12Q8N-qqPgSRd4pDqqGnDev1RIQHN0wgC/view?usp=drive_link)
+[参考图2](https://drive.google.com/file/d/1lz-njWoYqCccL5QXidnfZtO5ZmB0L1JF/view?usp=drive_link)
+
+    班斯卡-什佳夫尼察 1993年
+`在标点的位置最左侧墙上有标志`
+[位置](https://maps.app.goo.gl/xxqLG4YGWRCmmaN6A)
+[参考图](https://drive.google.com/file/d/1vU-ioIxvMOWvNC6fbMgBf4J5PXt01oQI/view?usp=drive_link)
+
+3. 塞默灵铁路（c,1998年）
+`车站内有标志`
+[位置](https://maps.app.goo.gl/2a1foM9MU92pmhS18)
+[参考图](https://drive.google.com/file/d/1CNgEzcZDmpOmcbxiDBSa0s6EACfiQpZ2/view?usp=drive_link)
+
+    格拉茨城历史中心与埃根博格城堡（1999年）
+    `格拉茨西边的城堡公园大门处有牌子，城里作为备份，有个小标`
+    [位置](https://maps.app.goo.gl/PAdn1xzUPxLZKDNu8)
+    [备份位置](https://maps.app.goo.gl/GXdaAC71QnCNkt2A7)
+    [参考图1](https://drive.google.com/file/d/1rtH5mqFsdedyPCVtuOwk5zafYMI_Iazp/view?usp=drive_link)
+    [参考图2](https://drive.google.com/file/d/17xkxTTQ7w_wMGJIxBXArJKk2By9aDMqJ/view?usp=drive_link)
+    [参考图3](https://drive.google.com/file/d/1MMr0eOOhoR_Fg1FVqdJaKqX1UDpFGJHf/view?usp=drive_link)
