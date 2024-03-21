@@ -216,3 +216,57 @@
 [花园参考图](https://drive.google.com/file/d/1wJzzoOW9h8_PiuW7kNi7kSYF-kSXIFH_/view?usp=drive_link)
 [城堡位置](https://maps.app.goo.gl/GCqnRJ3ZtYxdt4R67)
 [城堡参考图](https://drive.google.com/file/d/1Hoc9NJjnJQyBtM2U94FYi1LQoie-3rKH/view?usp=drive_link)
+
+    布尔诺的图根哈特别墅（2001年）
+    `布尔诺的图根哈特别墅，门口的指示牌上有标志`
+    [位置](https://maps.app.goo.gl/rJqtHscE1KPvzrcj8)
+    [参考图](https://drive.google.com/file/d/1g0jZkfvyDHQIuaDS7fhInqk_EGeh1fMD/view?usp=drive_link)
+
+    莱德尼采-瓦尔季采文化景观（1996年）
+    `莱德尼采-瓦尔季采文化景观，花园里建筑物边上的牌子上有标志`
+    [位置](https://maps.app.goo.gl/Y8PBMZcsQZ5UCmmq5)
+    [参考图](https://drive.google.com/file/d/1vTksZT_Q0uvm-GFbvUt15M48TxR1yX1I/view?usp=drive_link)
+
+# Hungry
+1. 新锡德尔湖与费尔特湖地区文化景观（2001年）
+`观景台的栏杆上有小标志，边上可以停车`
+[位置](https://maps.app.goo.gl/PXLKRG3s85aTmvKu5)
+[参考图](https://drive.google.com/file/d/1FtCO9zppNP3_szaQi9Sgch7lfI1UNK87/view?usp=drive_link)
+
+    千年本笃会修道院及其自然环境（1996年）
+    `千年本笃会修道院及其自然环境，牌子在下面的路边`
+    [位置](https://maps.app.goo.gl/oUtkyX581ct3Di3v6)
+    [参考图](https://drive.google.com/file/d/1-5qXR5sI6i8SRv6KPBufE7pgMg9echk8/view?usp=drive_link)
+
+    布达佩斯
+    `石栏杆上有金属牌`
+    [位置](https://maps.app.goo.gl/hMbf3CrTw6VBRrR38)
+
+2. 佩奇的早期基督教墓地（2000年）
+`牌子在门口，周一关门`
+[位置](https://maps.app.goo.gl/Rgkht7eaAwNyn3RK7)
+[参考图](https://drive.google.com/file/d/1WAr5GCXmm30eKn3XAWFETE9tZ-6oZLoj/view?usp=drive_link)
+
+3. 霍洛克古村落及其周围地区（1987年）
+`霍洛克古村，乌鸦雕塑上有牌子`
+[位置](https://maps.app.goo.gl/qY4AYneAHxH6CDUx7)
+[参考图](https://drive.google.com/file/d/1TpEN5_N23uUVeOvVRn5METteupU5kekG/view?usp=drive_link)
+
+    霍尔托巴吉国家公园—匈牙利大平原（1999年）
+    `霍尔托巴吉国家公园，有石头雕塑`
+    [位置](https://maps.app.goo.gl/aQe7VrrkMYsWkdkp8)
+    [参考图](https://drive.google.com/file/d/1HEKNqBO5PBglGgh7ffoVfiAPoPzLQd7R/view?usp=drive_link)
+
+    托卡伊葡萄酒产地历史文化景观（2002年）
+    `托卡伊教堂边上的招牌上有个小标`
+    [位置1](https://maps.app.goo.gl/Wt6reWcA4xdRtBMw5)
+    [位置2](https://maps.app.goo.gl/G6WgepHdFrTpjJJc8)
+
+# Slovakia
+1. 巴尔代约夫古城保护区 2000年
+`巴尔代约夫古城保护区，牌子在市政厅的墙上`
+[位置](https://maps.app.goo.gl/6ivXb6XyU6pE2aPQ6)
+[参考图](https://drive.google.com/file/d/1uvTrMX6vLUWiSrMTqRqVrGp1cf2HukSw/view?usp=drive_link)
+
+
+    
