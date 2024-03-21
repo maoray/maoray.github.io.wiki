@@ -192,5 +192,6 @@
 
 6. 特热比奇犹太社区及圣普罗科皮乌斯大教堂
 `游客中心门口的招牌上有标识，教堂外墙上也可能有牌子`
-[位置](https://maps.app.goo.gl/p9zopaWBgPW5HQA88)
+[位置1](https://maps.app.goo.gl/yCLJxCwvKQMRTxpX9)
+[位置2](https://maps.app.goo.gl/p9zopaWBgPW5HQA88)
 [参考图](https://drive.google.com/file/d/15dyMbndmo82h1DyrWGiW2uoRX2x46I6u/view?usp=drive_link)
