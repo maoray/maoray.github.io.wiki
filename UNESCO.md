@@ -1,8 +1,9 @@
 # Greece + Albania
 
 1. 罗得中世纪古城(1988)
-`向城内走，牌子在下一道城墙上`
-[位置](https://maps.app.goo.gl/PWom9my57Z983xii7)
+`向城内走，牌子在下一道城墙上，位置2还有一个金属牌`
+[位置1](https://maps.app.goo.gl/PWom9my57Z983xii7)
+[位置2](https://maps.app.goo.gl/aUN6Sdu1MyK8CArDA)
 [参考图](https://drive.google.com/file/d/1YnPHzSSo414ZE1dP0ttNtCzgGU7q5As-/view?usp=drive_link)
 
 2. 萨莫斯岛的毕达哥利翁及赫拉神殿（1992）
