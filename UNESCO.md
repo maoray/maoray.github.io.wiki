@@ -4,7 +4,8 @@
 `向城内走，牌子在下一道城墙上，位置2还有一个金属牌`
 [位置1](https://maps.app.goo.gl/PWom9my57Z983xii7)
 [位置2](https://maps.app.goo.gl/aUN6Sdu1MyK8CArDA)
-[参考图](https://drive.google.com/file/d/1YnPHzSSo414ZE1dP0ttNtCzgGU7q5As-/view?usp=drive_link)
+[参考图1](https://drive.google.com/file/d/1YnPHzSSo414ZE1dP0ttNtCzgGU7q5As-/view?usp=drive_link)
+[参考图2](https://drive.google.com/file/d/1gxcjASDDFfO0f0YdLge-4YPuIv6khfkN/view?usp=drive_link)
 
 2. 萨莫斯岛的毕达哥利翁及赫拉神殿（1992）
 `牌子在围栏里的建筑物墙上，每周二休息，关门时间为15:30`
