@@ -49,17 +49,17 @@
 
     埃皮达鲁斯考古遗址1988
     `埃皮达鲁斯有石雕牌子，在内部，13:00关门，17:00到20:00`
-    [位置](https://maps.app.goo.gl/yXtHRwXFcbNQbuan9)
+    [位置](https://maps.app.goo.gl/dQ4CQi6UMX7FLX49A)
     [参考图](https://drive.google.com/file/d/14wES_2ou2bhYA_kNyQt69EFBhj7OeMe9/view?usp=drive_link)
 
     迈锡尼1999
     `迈锡尼有白色劣质牌子，位置不详，关门时间20:00`
-    [位置](https://maps.app.goo.gl/dQ4CQi6UMX7FLX49A)
+    [位置](https://maps.app.goo.gl/guHuSW4aLC4KP3P66)
     [参考图](https://drive.google.com/file/d/1He8BtTGfhZZ_DryBhdV625iX25-OWTkS/view?usp=drive_link)
     
     梯林斯的考古遗址1999
     `梯林斯，停车场的金属围栏边有白色立牌，关门时间15:30`
-    [位置](https://maps.app.goo.gl/guHuSW4aLC4KP3P66)
+    [位置](https://maps.app.goo.gl/yXtHRwXFcbNQbuan9)
     [参考图](https://drive.google.com/file/d/1eWPZ6xkJ0qtf3qq3H5cDoqIPNpSwnn9R/view?usp=drive_link)
 
     米斯特拉斯考古遗址1989
